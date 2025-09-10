@@ -1,0 +1,9 @@
+
+{
+  "name": "an-voc8-legal-ai",
+  "version": "1.0.0",
+  "description": "Secure proxy for AN-Voc8 Legal AI",
+  "dependencies": {
+    "@google/genai": "^1.18.0"
+  }
+}

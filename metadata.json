@@ -1,0 +1,5 @@
+{
+  "name": "AN-Voc8 - Legal AI Assistant",
+  "description": "An advanced Retrieval-Augmented Generation (RAG) agent named AN-Voc8 for law students and advocates. It provides a one-stop platform for critical case-related Q&A, document analysis, case research, and access to legal tools, with a focus on multi-jurisdictional precedents.",
+  "requestFramePermissions": []
+}
